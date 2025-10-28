@@ -1,2 +1,3 @@
 console.log("This is a simple JavaScript file.");
 console.log("It demonstrates basic logging functionality.");
+console.log("Hii")
